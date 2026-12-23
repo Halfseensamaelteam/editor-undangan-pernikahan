@@ -1,1 +1,1 @@
-{"functions":{"api/ayat.js":{"maxDuration":10},"api/denah.js":{"maxDuration":10},"api/print-auth.js":{"maxDuration":10}}}
+{"functions":{"api/ayat.js":{"maxDuration":10},"api/denah.js":{"maxDuration":10},"api/print-auth.js":{"maxDuration":10},"api/denah-ai.js":{"maxDuration":60}}}
